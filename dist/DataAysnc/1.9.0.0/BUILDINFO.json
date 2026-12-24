@@ -1,0 +1,9 @@
+{
+  "plugin": "DataAysnc",
+  "version": "1.9.0.0",
+  "builtAt": "2026-12-24T15:20:37+08:00",
+  "sourceCommit": "2e41fb6",
+  "package": "DataAysnc.zip",
+  "packageSha256": "6fd4f1d6ef6308ec6fb8705d36a59ae96854f618f4dd5c515be2c8cebbffdbe2",
+  "dllSha256": "d2bd8db07047005b3557909d6480c7bbd00298553c07eda3ed74cf378be904bc"
+}
