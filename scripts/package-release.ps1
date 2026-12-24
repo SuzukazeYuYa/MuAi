@@ -61,10 +61,7 @@ foreach ($name in $plugins) {
     $builtAt = (Get-Date).ToString('yyyy-MM-ddTHH:mm:sszzz')
     $sourceCommit = (git -C $projectDir rev-parse --short HEAD 2>$null)
 
-    $sha = @"
-$zipHash  $name.zip
-$dllHash  $name.dll
-"@
+    $sha = "$zipHash  $name.zip"
     Set-Content -LiteralPath (Join-Path $outDir 'SHA256SUMS.txt') -Value $sha -Encoding utf8
 
     $buildInfo = [ordered]@{
