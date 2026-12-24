@@ -7,7 +7,7 @@
 卫月（Dalamud）→ 设置 → 实验性功能 → 自定义插件仓库，粘贴：
 
 ```
-https://raw.githubusercontent.com/SuzukazeYuYa/MuAiPlugins/main/pluginmaster.json
+https://raw.githubusercontent.com/SuzukazeYuYa/MuAi/main/pluginmaster.json
 ```
 
 保存后在「插件安装器」里搜索插件名即可。
