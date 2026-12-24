@@ -5,7 +5,7 @@
     "Punchline": "让所有角色共用一套操作习惯",
     "Description": "逐项勾选同步 HUD 布局、键位、操作设置等配置，支持手动、实时监听、登出三种触发。套装、物品栏等角色私有数据默认排除。",
     "InternalName": "DataAysnc",
-    "AssemblyVersion": "1.9.0.0",
+    "AssemblyVersion": "1.9.0.1",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
     "Tags": [
@@ -19,16 +19,16 @@
       "utility"
     ],
     "RepoUrl": "https://github.com/SuzukazeYuYa/DataAysnc",
-    "IconUrl": "https://raw.githubusercontent.com/SuzukazeYuYa/MuAi/a3dd70cc1b352de5fb6fa08ed80d82c568962903/assets/DataAysnc/icon.png",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/SuzukazeYuYa/MuAi/a3dd70cc1b352de5fb6fa08ed80d82c568962903/dist/DataAysnc/1.9.0.0/DataAysnc.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/SuzukazeYuYa/MuAi/a3dd70cc1b352de5fb6fa08ed80d82c568962903/dist/DataAysnc/1.9.0.0/DataAysnc.zip",
-    "LastUpdate": 1798096846,
+    "IconUrl": "https://raw.githubusercontent.com/SuzukazeYuYa/MuAi/21650903e0a106cb03c84c88ed173632b080c904/assets/DataAysnc/icon.png",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/SuzukazeYuYa/MuAi/21650903e0a106cb03c84c88ed173632b080c904/dist/DataAysnc/1.9.0.1/DataAysnc.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/SuzukazeYuYa/MuAi/21650903e0a106cb03c84c88ed173632b080c904/dist/DataAysnc/1.9.0.1/DataAysnc.zip",
+    "LastUpdate": 1798098101,
     "IsHide": false,
     "IsTestingExclusive": false,
     "LoadRequiredState": 0,
     "LoadSync": false,
     "CanUnloadAsync": false,
-    "Changelog": "1.9.0.0：首次发布。逐项勾选同步 HUD 布局、键位、操作设置，支持手动、实时监听、登出三种触发；套装与物品栏等角色私有数据默认排除。"
+    "Changelog": "1.9.0.1：角色页「双向同步」状态改用绿色字体，便于区分当前角色状态；同时升版本号，修复 1.9.0.0 只重打包未升版导致已安装客户端收不到更新的问题。"
   },
   {
     "Author": "MuAi",
@@ -45,9 +45,9 @@
       "trade"
     ],
     "RepoUrl": "https://github.com/SuzukazeYuYa/AutoTrade",
-    "IconUrl": "https://raw.githubusercontent.com/SuzukazeYuYa/MuAi/a3dd70cc1b352de5fb6fa08ed80d82c568962903/assets/AutoTrade/icon.png",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/SuzukazeYuYa/MuAi/a3dd70cc1b352de5fb6fa08ed80d82c568962903/dist/AutoTrade/1.0.0.0/AutoTrade.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/SuzukazeYuYa/MuAi/a3dd70cc1b352de5fb6fa08ed80d82c568962903/dist/AutoTrade/1.0.0.0/AutoTrade.zip",
+    "IconUrl": "https://raw.githubusercontent.com/SuzukazeYuYa/MuAi/21650903e0a106cb03c84c88ed173632b080c904/assets/AutoTrade/icon.png",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/SuzukazeYuYa/MuAi/21650903e0a106cb03c84c88ed173632b080c904/dist/AutoTrade/1.0.0.0/AutoTrade.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/SuzukazeYuYa/MuAi/21650903e0a106cb03c84c88ed173632b080c904/dist/AutoTrade/1.0.0.0/AutoTrade.zip",
     "LastUpdate": 1798096846,
     "IsHide": false,
     "IsTestingExclusive": false,
@@ -71,9 +71,9 @@
       "ui"
     ],
     "RepoUrl": "https://github.com/SuzukazeYuYa/WorldGrouping",
-    "IconUrl": "https://raw.githubusercontent.com/SuzukazeYuYa/MuAi/a3dd70cc1b352de5fb6fa08ed80d82c568962903/assets/WorldGrouping/icon.png",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/SuzukazeYuYa/MuAi/a3dd70cc1b352de5fb6fa08ed80d82c568962903/dist/WorldGrouping/1.0.0.0/WorldGrouping.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/SuzukazeYuYa/MuAi/a3dd70cc1b352de5fb6fa08ed80d82c568962903/dist/WorldGrouping/1.0.0.0/WorldGrouping.zip",
+    "IconUrl": "https://raw.githubusercontent.com/SuzukazeYuYa/MuAi/21650903e0a106cb03c84c88ed173632b080c904/assets/WorldGrouping/icon.png",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/SuzukazeYuYa/MuAi/21650903e0a106cb03c84c88ed173632b080c904/dist/WorldGrouping/1.0.0.0/WorldGrouping.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/SuzukazeYuYa/MuAi/21650903e0a106cb03c84c88ed173632b080c904/dist/WorldGrouping/1.0.0.0/WorldGrouping.zip",
     "LastUpdate": 1798096846,
     "IsHide": false,
     "IsTestingExclusive": false,
