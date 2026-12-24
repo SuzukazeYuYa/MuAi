@@ -1,0 +1,83 @@
+[
+  {
+    "Author": "MuAi",
+    "Name": "角色配置同步",
+    "Punchline": "让所有角色共用一套操作习惯",
+    "Description": "逐项勾选同步 HUD 布局、键位、操作设置等配置，支持手动、实时监听、登出三种触发。套装、物品栏等角色私有数据默认排除。",
+    "InternalName": "DataAysnc",
+    "AssemblyVersion": "1.9.0.0",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 15,
+    "Tags": [
+      "config",
+      "sync",
+      "hud",
+      "keybind",
+      "utility"
+    ],
+    "CategoryTags": [
+      "utility"
+    ],
+    "RepoUrl": "https://github.com/SuzukazeYuYa/DataAysnc",
+    "IconUrl": "https://raw.githubusercontent.com/SuzukazeYuYa/MuAiPlugins/99d046934c7242e9c66fb3555de7c358d116fd62/assets/DataAysnc/icon.png",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/SuzukazeYuYa/MuAiPlugins/99d046934c7242e9c66fb3555de7c358d116fd62/dist/DataAysnc/1.9.0.0/DataAysnc.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/SuzukazeYuYa/MuAiPlugins/99d046934c7242e9c66fb3555de7c358d116fd62/dist/DataAysnc/1.9.0.0/DataAysnc.zip",
+    "LastUpdate": 1798096846,
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "Changelog": "1.9.0.0：首次发布。逐项勾选同步 HUD 布局、键位、操作设置，支持手动、实时监听、登出三种触发；套装与物品栏等角色私有数据默认排除。"
+  },
+  {
+    "Author": "MuAi",
+    "Name": "自动交易",
+    "Punchline": "对目标玩家自动交付指定物品与金币，并自动接受收到的交易。",
+    "Description": "按背包物品与金币清单，分轮向目标玩家发起交易、放入物品与金币、锁定并确认；支持自动接受他人发起的交易（自动点「提出条件」与「是」）。",
+    "InternalName": "AutoTrade",
+    "AssemblyVersion": "1.0.0.0",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 15,
+    "Tags": [
+      "utility",
+      "automation",
+      "trade"
+    ],
+    "RepoUrl": "https://github.com/SuzukazeYuYa/AutoTrade",
+    "IconUrl": "https://raw.githubusercontent.com/SuzukazeYuYa/MuAiPlugins/99d046934c7242e9c66fb3555de7c358d116fd62/assets/AutoTrade/icon.png",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/SuzukazeYuYa/MuAiPlugins/99d046934c7242e9c66fb3555de7c358d116fd62/dist/AutoTrade/1.0.0.0/AutoTrade.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/SuzukazeYuYa/MuAiPlugins/99d046934c7242e9c66fb3555de7c358d116fd62/dist/AutoTrade/1.0.0.0/AutoTrade.zip",
+    "LastUpdate": 1798096846,
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "AcceptsFeedback": false,
+    "Changelog": "1.0.0.0：首次发布。按背包物品与金币清单分轮向目标玩家发起交易、放入物品与金币、锁定并确认，并自动接受他人发起的交易。"
+  },
+  {
+    "Author": "MuAi, DSH",
+    "Name": "世界分组",
+    "Punchline": "恢复国服「跨界传送」的四大区分组。",
+    "Description": "在游戏加载或读取 World 表时，把 23 台服务器的 DataCenter / LogicalDataCenter 从合并后的 101 恢复为莫古力 102、猫小胖 103、豆豆柴 104，并同步 WorldHelper 运行时缓存，让游戏自带的「跨界传送」窗口重新按大区分组显示。只改写游戏内存，不改动任何游戏文件，关闭插件时自动还原。",
+    "InternalName": "WorldGrouping",
+    "AssemblyVersion": "1.0.0.0",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 15,
+    "Tags": [
+      "utility",
+      "ui"
+    ],
+    "RepoUrl": "https://github.com/SuzukazeYuYa/WorldGrouping",
+    "IconUrl": "https://raw.githubusercontent.com/SuzukazeYuYa/MuAiPlugins/99d046934c7242e9c66fb3555de7c358d116fd62/assets/WorldGrouping/icon.png",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/SuzukazeYuYa/MuAiPlugins/99d046934c7242e9c66fb3555de7c358d116fd62/dist/WorldGrouping/1.0.0.0/WorldGrouping.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/SuzukazeYuYa/MuAiPlugins/99d046934c7242e9c66fb3555de7c358d116fd62/dist/WorldGrouping/1.0.0.0/WorldGrouping.zip",
+    "LastUpdate": 1798096846,
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "LoadPriority": 0,
+    "Changelog": "1.0.0.0：首次发布。把 23 台服务器的 DataCenter / LogicalDataCenter 恢复为莫古力 102、猫小胖 103、豆豆柴 104，让跨界传送窗口按大区重新分组；关闭插件自动还原。"
+  }
+]
