@@ -44,7 +44,10 @@ foreach ($name in $plugins) {
     if (Test-Path -LiteralPath $stage) { Remove-Item -LiteralPath $stage -Recurse -Force }
     New-Item -ItemType Directory -Force -Path (Join-Path $stage 'images') | Out-Null
 
-    Copy-Item -LiteralPath $dll -Destination $stage
+    # 主程序集与全部运行时依赖：第三方库（AddonToolkit / OmenTools / FFXIVClientStructs.Expansion 等）
+    # 必须随包分发，否则客户端加载时报「依赖不全」。pdb / xml 不打包。
+    Get-ChildItem -LiteralPath $bin -File | Where-Object { $_.Extension -in '.dll', '.so', '.dylib' } |
+        Copy-Item -Destination $stage
     $deps = Join-Path $bin "$name.deps.json"
     if (Test-Path -LiteralPath $deps) { Copy-Item -LiteralPath $deps -Destination $stage }
     Copy-Item -LiteralPath $manifestPath -Destination $stage

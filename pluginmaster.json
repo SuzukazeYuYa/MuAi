@@ -63,7 +63,7 @@
     "Punchline": "对国服[选择服务器]以及[跨界传送]使用旧四个大区进行服务器分组。",
     "Description": "在角色选择界面用四大区（陆行鸟 / 莫古力 / 猫小胖 / 豆豆柴）分组显示服务器，支持大区下拉切换，并可隐藏当前无人的世界；跨界传送界面也按原始四大区重新分组，缓解服务器过多、难以查找的问题。\n当检测到 DailyRoutines 加载了同类服务器选择功能时，可自动收起本插件的选人覆盖层以避免冲突；关闭或卸载插件时会自动还原被改写的字段，全程不修改任何游戏文件。",
     "InternalName": "WorldGrouping",
-    "AssemblyVersion": "1.1.0.0",
+    "AssemblyVersion": "1.1.0.1",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
     "Tags": [
@@ -72,12 +72,12 @@
     ],
     "RepoUrl": "https://github.com/SuzukazeYuYa/WorldGrouping",
     "IconUrl": "https://raw.githubusercontent.com/SuzukazeYuYa/MuAi/1b0f517f3a5b43033e4e4622054cb53f1eb7bfde/assets/WorldGrouping/icon.png",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/SuzukazeYuYa/MuAi/1b0f517f3a5b43033e4e4622054cb53f1eb7bfde/dist/WorldGrouping/1.1.0.0/WorldGrouping.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/SuzukazeYuYa/MuAi/1b0f517f3a5b43033e4e4622054cb53f1eb7bfde/dist/WorldGrouping/1.1.0.0/WorldGrouping.zip",
-    "LastUpdate": 1798217009,
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/SuzukazeYuYa/MuAi/1b0f517f3a5b43033e4e4622054cb53f1eb7bfde/dist/WorldGrouping/1.1.0.1/WorldGrouping.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/SuzukazeYuYa/MuAi/1b0f517f3a5b43033e4e4622054cb53f1eb7bfde/dist/WorldGrouping/1.1.0.1/WorldGrouping.zip",
+    "LastUpdate": 1798217320,
     "IsHide": false,
     "IsTestingExclusive": false,
     "LoadPriority": 0,
-    "Changelog": "1.1.0.0：角色选择界面新增四大区分组覆盖层——按陆行鸟 / 莫古力 / 猫小胖 / 豆豆柴 分页显示，头部改为大区下拉切换，可隐藏当前无人的世界；分页与分组统一列宽行距，头部还原原生节标题样式。修复反复切换开关后服务器列表丢失的问题，弹层按钮缓存改为随旧下拉释放、重建时重新反射。"
+    "Changelog": "1.1.0.1：修复安装后报「依赖不全」——包内补齐 AddonToolkit、OmenTools、FFXIVClientStructs.Expansion 等全部运行时程序集，功能与 1.1.0.0 相同。角色选择界面按四大区分组显示服务器，头部可下拉切换大区、可隐藏无人的世界；修复反复切换开关后服务器列表丢失。"
   }
 ]
