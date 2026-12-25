@@ -4,8 +4,10 @@
 
 ## 本次变更
 
-- 修复安装后报「依赖不全」：1.1.0.0 的安装包里只有插件本体，缺少 AddonToolkit、OmenTools、FFXIVClientStructs.Expansion 及其传递依赖共 33 个运行时程序集，装好后插件无法加载。1.1.0.1 已把这些依赖全部打进包内（37 个文件，约 13.8 MB）。
-- 功能与 1.1.0.0 完全一致，已能正常运行的用户不必重新安装。
+- 修复安装后报「依赖不全」：1.1.0.0 的安装包里只有插件本体，缺少 AddonToolkit、OmenTools、FFXIVClientStructs.Expansion 等运行时程序集，装好后插件无法加载。
+- 1.1.0.1 的包内补齐运行必需依赖，共 11 个文件、约 2.1 MB：
+  AddonToolkit、OmenTools、FFXIVClientStructs.Expansion、GuerrillaNtp、Jeffijoe.MessageFormat、Markdig、Microsoft.Extensions.DependencyInjection、TinyPinyin，加上插件本体、清单与图标。
+- 功能与 1.1.0.0 完全一致。
 
 ## 1.1.0.0 带来的功能
 
@@ -16,7 +18,7 @@
 
 ## 升级说明
 
-在插件安装器里点更新即可，配置项保留。如果之前装过 1.1.0.0 且报依赖错误，更新到 1.1.0.1 后即可正常加载。
+在插件安装器里点更新即可，配置项保留。如果之前装过 1.1.0.0 且报依赖错误，卸载后重装 1.1.0.1。
 
 ## 安装
 
@@ -24,4 +26,4 @@
 
 - 安装包：`dist/WorldGrouping/1.1.0.1/WorldGrouping.zip`
 - 校验和：`dist/WorldGrouping/1.1.0.1/SHA256SUMS.txt`
-- 上一版：`dist/WorldGrouping/1.1.0.0/WorldGrouping.zip`（缺依赖，不建议使用）
+- 构建信息：`dist/WorldGrouping/1.1.0.1/BUILDINFO.json`（含完整依赖清单）
