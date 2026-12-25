@@ -1,9 +1,9 @@
 {
   "plugin": "WorldGrouping",
   "version": "1.0.0.0",
-  "builtAt": "2026-12-25T17:14:31+08:00",
-  "sourceCommit": "9157182",
+  "builtAt": "2026-12-25T17:24:16+08:00",
+  "sourceCommit": "381b9af",
   "package": "WorldGrouping.zip",
-  "packageSha256": "e9c922bfe4c167af29049a586a62753652ac8d7be8eccd09110e13ae2ea70b08",
+  "packageSha256": "e363efd30774227fb287dc5a182efc8a601cd723a6531aafad1afc9176b6593b",
   "dllSha256": "364cf9a8bb0f5293df21a4ffdc2efbba820244968f043e7f9bc1bebc66e82892"
 }
