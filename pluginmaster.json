@@ -60,10 +60,10 @@
   {
     "Author": "MuAi",
     "Name": "世界分组",
-    "Punchline": "恢复CN服跨界传送的四大区分组。",
-    "Description": "在游戏加载或读取 World 表时，把 23 台服务器的 DataCenter / LogicalDataCenter 从合并后的 101 恢复为莫古力 102、猫小胖 103、豆豆柴 104，并同步 WorldHelper 运行时缓存，让游戏自带的「跨界传送」窗口重新按大区分组显示。只改写游戏内存，不改动任何游戏文件，关闭插件时自动还原。",
+    "Punchline": "对国服[选择服务器]以及[跨界传送]使用旧四个大区进行服务器分组。",
+    "Description": "在角色选择界面用四大区（陆行鸟 / 莫古力 / 猫小胖 / 豆豆柴）分组显示服务器，支持大区下拉切换，并可隐藏当前无人的世界；跨界传送界面也按原始四大区重新分组，缓解服务器过多、难以查找的问题。\n当检测到 DailyRoutines 加载了同类服务器选择功能时，可自动收起本插件的选人覆盖层以避免冲突；关闭或卸载插件时会自动还原被改写的字段，全程不修改任何游戏文件。",
     "InternalName": "WorldGrouping",
-    "AssemblyVersion": "1.0.0.0",
+    "AssemblyVersion": "1.1.0.0",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
     "Tags": [
@@ -72,12 +72,12 @@
     ],
     "RepoUrl": "https://github.com/SuzukazeYuYa/WorldGrouping",
     "IconUrl": "https://raw.githubusercontent.com/SuzukazeYuYa/MuAi/722ac5d916133cec845feba78892992d4b6ec44e/assets/WorldGrouping/icon.png",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/SuzukazeYuYa/MuAi/722ac5d916133cec845feba78892992d4b6ec44e/dist/WorldGrouping/1.0.0.0/WorldGrouping.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/SuzukazeYuYa/MuAi/722ac5d916133cec845feba78892992d4b6ec44e/dist/WorldGrouping/1.0.0.0/WorldGrouping.zip",
-    "LastUpdate": 1798096846,
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/SuzukazeYuYa/MuAi/722ac5d916133cec845feba78892992d4b6ec44e/dist/WorldGrouping/1.1.0.0/WorldGrouping.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/SuzukazeYuYa/MuAi/722ac5d916133cec845feba78892992d4b6ec44e/dist/WorldGrouping/1.1.0.0/WorldGrouping.zip",
+    "LastUpdate": 1798217009,
     "IsHide": false,
     "IsTestingExclusive": false,
     "LoadPriority": 0,
-    "Changelog": "1.0.0.0：首次发布。把 23 台服务器的 DataCenter / LogicalDataCenter 恢复为莫古力 102、猫小胖 103、豆豆柴 104，让跨界传送窗口按大区重新分组；关闭插件自动还原。"
+    "Changelog": "1.1.0.0：角色选择界面新增四大区分组覆盖层——按陆行鸟 / 莫古力 / 猫小胖 / 豆豆柴 分页显示，头部改为大区下拉切换，可隐藏当前无人的世界；分页与分组统一列宽行距，头部还原原生节标题样式。修复反复切换开关后服务器列表丢失的问题，弹层按钮缓存改为随旧下拉释放、重建时重新反射。"
   }
 ]
