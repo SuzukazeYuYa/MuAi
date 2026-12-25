@@ -1,0 +1,9 @@
+{
+  "plugin": "AutoTrade",
+  "version": "1.0.0.2",
+  "builtAt": "2026-12-25T17:05:03+08:00",
+  "sourceCommit": "c9e3189",
+  "package": "AutoTrade.zip",
+  "packageSha256": "70674666eeccc71e0ce28ff7e24a8e7d1373a840d19b77393ead4b2ea5fc17a2",
+  "dllSha256": "b95f9daa11e8cb9f4bfd1a16f9cd60cb02a363ed06327d3768d97e7a5a33deb6"
+}
