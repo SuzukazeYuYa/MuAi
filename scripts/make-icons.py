@@ -1,29 +1,33 @@
 # -*- coding: utf-8 -*-
-"""生成 MuAi 库链三枚插件图标（v3：按插件列表 48px 辨识度设计）。
+"""生成 MuAi 库链三枚插件图标（v4：按 48px 列表辨识度设计，多色区分）。
 
 设计语言：
-  - 512x512，纯色深青底 #1E4C61，不用渐变、不用光晕（渐变缩到 48px 会糊成一片）
-  - 三色：白青 #E9FCFF（面）、亮青 #6FE0F5（线）、琥珀 #FFC24A（点缀）
-  - 线宽统一 30（512 坐标），图形撑满，四周留白 16~24px
-  - 每枚只保留 2~3 个视觉元素，避免细碎细节
-  - 注意：本文件的 ImageDraw 不做 alpha 混合，避免使用半透明填充
-用法： python make-icons.py [输出根目录]
+  - 512x512，深蓝紫双色竖向渐变底，不用光晕、不用细碎纹理
+  - 统一线宽 30（512 坐标），图形撑满，四周留白 16~24px
+  - 配色分工：同步=白人物+青环+琥珀箭头 / 交易=琥珀金币+青弧 / 分组=青环+四色节点
+  - 注意：ImageDraw 不做 alpha 混合，避免使用半透明填充
 """
 import math
 import os
 import sys
 
-from PIL import Image, ImageDraw
+from PIL import Image, ImageDraw, ImageOps
 
-S = 512           # 输出尺寸
-K = 4             # 超采样倍率
+S = 512
+K = 4
 W = S * K
 
-BG = (30, 76, 97, 255)        # 深青底
-WHITE = (233, 252, 255, 255)  # 白青面
-CY = (111, 224, 245, 255)     # 亮青线
-AM = (255, 194, 74, 255)      # 琥珀
-LW = 30                       # 统一线宽（512 坐标）
+BG_TOP = (34, 48, 92)
+BG_BOT = (19, 23, 46)
+BORDER = (78, 100, 156, 255)
+
+WHITE = (239, 253, 255, 255)
+CY = (79, 211, 245, 255)
+AM = (255, 194, 74, 255)
+AM_D = (176, 116, 30, 255)
+PUR = (180, 140, 255, 255)
+GRN = (111, 227, 166, 255)
+LW = 30
 
 
 def P(x, y):
@@ -53,27 +57,25 @@ def head(d, tip, ang, size, color):
     d.polygon([P(*tip), P(*p1), P(*p2)], fill=color)
 
 
-def arc_arrow(d, c, r, start, end, color=CY, lw=LW, size=48):
-    """顺时针画弧（弧带中心在 r-lw/2），起点圆头，end 端加箭头。"""
+def arc_arrow(d, c, r, start, end, color=CY, lw=LW, size=44, head_color=None):
     d.arc(box(c, r), start, end, fill=color, width=L(lw))
     rc = r - lw / 2
     d.ellipse(box(pt(c, rc, start), lw / 2), fill=color)
     a = math.radians(end)
     tip = (c[0] + rc * math.cos(a), c[1] + rc * math.sin(a))
     ang = math.degrees(math.atan2(math.cos(a), -math.sin(a)))
-    head(d, tip, ang, size, color)
+    head(d, tip, ang, size, head_color or color)
 
 
 def base():
-    img = Image.new("RGBA", (W, W), BG)
-    # 一圈很窄的亮边，让图标在深色列表里有清晰边界
+    g = Image.linear_gradient("L").resize((W, W), Image.BICUBIC)
+    img = ImageOps.colorize(g, black=BG_TOP, white=BG_BOT).convert("RGBA")
     d = ImageDraw.Draw(img, "RGBA")
-    d.rectangle([L(2), L(2), L(S - 2), L(S - 2)], outline=(52, 116, 142, 255), width=L(4))
+    d.rectangle([L(2), L(2), L(S - 2), L(S - 2)], outline=BORDER, width=L(4))
     return img
 
 
 def person(d, cx, head_cy, r, bottom, color):
-    """圆头 + 圆顶直边肩部，底部平切的半身剪影。"""
     hw = r * 2.0
     top = head_cy + r * 0.5
     d.ellipse(box((cx, head_cy), r), fill=color)
@@ -82,54 +84,40 @@ def person(d, cx, head_cy, r, bottom, color):
 
 
 def icon_sync():
-    """角色配置同步：一个人物剪影 + 环形循环箭头。"""
     img = base()
     d = ImageDraw.Draw(img, "RGBA")
-
     person(d, 256, 168, 64, 380, WHITE)
-
-    arc_arrow(d, (256, 240), 224, 316, 290, size=44)
+    arc_arrow(d, (256, 240), 224, 316, 290, color=CY, size=44, head_color=AM)
     return img
 
 
 def icon_trade():
-    """自动交易：金币 + 两条对流弧箭头。"""
     img = base()
     d = ImageDraw.Draw(img, "RGBA")
     c = (256, 244)
-
     d.ellipse(box(c, 118), fill=AM)
-    d.ellipse(box(c, 74), outline=(203, 144, 44, 255), width=L(24))
-
+    d.ellipse(box(c, 74), outline=AM_D, width=L(24))
     r = 200
-    arc_arrow(d, c, r, 200, 340, size=46)
-    arc_arrow(d, c, r, 20, 160, size=46)
+    arc_arrow(d, c, r, 200, 340, size=42)
+    arc_arrow(d, c, r, 20, 160, size=42)
     return img
 
 
 def icon_group():
-    """世界分组：四个大区节点连成环，中心一个聚焦点。"""
     img = base()
     d = ImageDraw.Draw(img, "RGBA")
     c = (256, 256)
     R = 208
     nr = 34
-
     d.ellipse(box(c, R), outline=CY, width=L(LW))
-
-    for a in (0, 90, 180, 270):
-        p = pt(c, R, a)
-        d.ellipse(box(p, nr), fill=WHITE)
-
-    d.ellipse(box(c, 26), fill=AM)
+    colors = {270: AM, 0: PUR, 90: GRN, 180: WHITE}
+    for a, col in colors.items():
+        d.ellipse(box(pt(c, R, a), nr), fill=col)
+    d.ellipse(box(c, 26), fill=WHITE)
     return img
 
 
-ICONS = [
-    ("DataAysnc", icon_sync),
-    ("AutoTrade", icon_trade),
-    ("WorldGrouping", icon_group),
-]
+ICONS = [("DataAysnc", icon_sync), ("AutoTrade", icon_trade), ("WorldGrouping", icon_group)]
 
 
 def main():
@@ -143,9 +131,7 @@ def main():
         os.makedirs(os.path.dirname(dst), exist_ok=True)
         out.save(dst, "PNG", optimize=True)
         smalls.append(out.resize((48, 48), Image.LANCZOS))
-        print(f"{dst}  {os.path.getsize(dst)} bytes")
-
-    # 模拟插件列表：深灰背景上的 48px
+        print(dst, os.path.getsize(dst), "bytes")
     strip = Image.new("RGB", (48 * 3 + 60, 96), (43, 43, 43))
     for i, s in enumerate(smalls):
         strip.paste(s, (15 + i * 63, 24))
