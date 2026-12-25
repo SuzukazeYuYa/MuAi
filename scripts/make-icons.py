@@ -1,27 +1,29 @@
 # -*- coding: utf-8 -*-
-"""生成 MuAi 库链三枚插件图标（统一视觉语言）。
+"""生成 MuAi 库链三枚插件图标（v3：按插件列表 48px 辨识度设计）。
 
 设计语言：
-  - 512x512，径向渐变深色底（中心 #142230 -> 边缘 #04070B），中心一层很淡的青色光晕
-  - 主色 亮青 #57D7E8，面块 深青 #1E4453，点缀 琥珀 #F0C45A
-  - 线宽统一 15（512 坐标），弧端圆头，无外发光、无写实材质、无文字
-  - 注意：本文件的 ImageDraw 不做 alpha 混合，所有半透明一律走独立图层 alpha_composite
+  - 512x512，纯色深青底 #1E4C61，不用渐变、不用光晕（渐变缩到 48px 会糊成一片）
+  - 三色：白青 #E9FCFF（面）、亮青 #6FE0F5（线）、琥珀 #FFC24A（点缀）
+  - 线宽统一 30（512 坐标），图形撑满，四周留白 16~24px
+  - 每枚只保留 2~3 个视觉元素，避免细碎细节
+  - 注意：本文件的 ImageDraw 不做 alpha 混合，避免使用半透明填充
 用法： python make-icons.py [输出根目录]
 """
 import math
 import os
 import sys
 
-from PIL import Image, ImageDraw, ImageOps
+from PIL import Image, ImageDraw
 
 S = 512           # 输出尺寸
 K = 4             # 超采样倍率
 W = S * K
 
-CY = (110, 230, 245, 255)     # 主青
-DARK = (46, 104, 126, 255)    # 深青面块
-AM = (255, 200, 72, 255)      # 琥珀
-LW = 20                       # 统一线宽（512 坐标）
+BG = (30, 76, 97, 255)        # 深青底
+WHITE = (233, 252, 255, 255)  # 白青面
+CY = (111, 224, 245, 255)     # 亮青线
+AM = (255, 194, 74, 255)      # 琥珀
+LW = 30                       # 统一线宽（512 坐标）
 
 
 def P(x, y):
@@ -42,22 +44,20 @@ def pt(c, r, deg):
 
 
 def head(d, tip, ang, size, color):
-    """在 tip 处画一个指向 ang 度（图像坐标）的三角箭头。"""
     a = math.radians(ang)
     dx, dy = math.cos(a), math.sin(a)
     px, py = -dy, dx
     b = (tip[0] - dx * size, tip[1] - dy * size)
-    p1 = (b[0] + px * size * 0.72, b[1] + py * size * 0.72)
-    p2 = (b[0] - px * size * 0.72, b[1] - py * size * 0.72)
+    p1 = (b[0] + px * size * 0.78, b[1] + py * size * 0.78)
+    p2 = (b[0] - px * size * 0.78, b[1] - py * size * 0.78)
     d.polygon([P(*tip), P(*p1), P(*p2)], fill=color)
 
 
-def arc_arrow(d, c, r, start, end, color=CY, lw=LW, size=30, round_start=True):
+def arc_arrow(d, c, r, start, end, color=CY, lw=LW, size=48):
     """顺时针画弧（弧带中心在 r-lw/2），起点圆头，end 端加箭头。"""
     d.arc(box(c, r), start, end, fill=color, width=L(lw))
     rc = r - lw / 2
-    if round_start:
-        d.ellipse(box(pt(c, rc, start), lw / 2), fill=color)
+    d.ellipse(box(pt(c, rc, start), lw / 2), fill=color)
     a = math.radians(end)
     tip = (c[0] + rc * math.cos(a), c[1] + rc * math.sin(a))
     ang = math.degrees(math.atan2(math.cos(a), -math.sin(a)))
@@ -65,36 +65,30 @@ def arc_arrow(d, c, r, start, end, color=CY, lw=LW, size=30, round_start=True):
 
 
 def base():
-    # 底色整体上提一档，避免小尺寸下糊成一块黑
-    grad = Image.radial_gradient("L").resize((W, W), Image.BICUBIC)
-    grad = grad.point(lambda v: min(255, int(255 * (v / 255) ** 0.55)))
-    img = ImageOps.colorize(grad, black=(36, 74, 96), white=(12, 26, 38)).convert("RGBA")
-
-    glow = Image.radial_gradient("L").resize((W, W), Image.BICUBIC)
-    glow = glow.point(lambda v: max(0, int(52 * (1 - min(1.0, v / 150.0)) ** 2)))
-    tint = Image.new("RGBA", (W, W), (110, 230, 245, 255))
-    tint.putalpha(glow)
-    return Image.alpha_composite(img, tint)
+    img = Image.new("RGBA", (W, W), BG)
+    # 一圈很窄的亮边，让图标在深色列表里有清晰边界
+    d = ImageDraw.Draw(img, "RGBA")
+    d.rectangle([L(2), L(2), L(S - 2), L(S - 2)], outline=(52, 116, 142, 255), width=L(4))
+    return img
 
 
 def person(d, cx, head_cy, r, bottom, color):
     """圆头 + 圆顶直边肩部，底部平切的半身剪影。"""
-    hw = r * 2.1
-    top = head_cy + r * 0.55
+    hw = r * 2.0
+    top = head_cy + r * 0.5
     d.ellipse(box((cx, head_cy), r), fill=color)
-    d.ellipse([L(cx - hw), L(top), L(cx + hw), L(top + hw * 1.35)], fill=color)
-    d.rectangle([L(cx - hw), L(top + hw * 0.675), L(cx + hw), L(bottom)], fill=color)
+    d.ellipse([L(cx - hw), L(top), L(cx + hw), L(top + hw * 1.25)], fill=color)
+    d.rectangle([L(cx - hw), L(top + hw * 0.62), L(cx + hw), L(bottom)], fill=color)
 
 
 def icon_sync():
-    """角色配置同步：两个人物剪影 + 环形循环箭头。"""
+    """角色配置同步：一个人物剪影 + 环形循环箭头。"""
     img = base()
     d = ImageDraw.Draw(img, "RGBA")
 
-    person(d, 300, 196, 34, 306, (66, 140, 165, 255))   # 后
-    person(d, 200, 228, 38, 352, CY)                      # 前
+    person(d, 256, 168, 64, 380, WHITE)
 
-    arc_arrow(d, (256, 248), 202, 312, 298, size=34)
+    arc_arrow(d, (256, 240), 224, 316, 290, size=44)
     return img
 
 
@@ -102,40 +96,32 @@ def icon_trade():
     """自动交易：金币 + 两条对流弧箭头。"""
     img = base()
     d = ImageDraw.Draw(img, "RGBA")
-    c = (256, 248)
+    c = (256, 244)
 
-    d.ellipse(box(c, 100), fill=AM)
-    d.ellipse(box(c, 74), outline=(26, 62, 80, 255), width=L(9))
+    d.ellipse(box(c, 118), fill=AM)
+    d.ellipse(box(c, 74), outline=(203, 144, 44, 255), width=L(24))
 
-    r = 182
-    arc_arrow(d, c, r, 200, 340, size=34)
-    arc_arrow(d, c, r, 20, 160, size=34)
+    r = 200
+    arc_arrow(d, c, r, 200, 340, size=46)
+    arc_arrow(d, c, r, 20, 160, size=46)
     return img
 
 
 def icon_group():
-    """世界分组：四个大区节点围绕中心，连成一体。"""
+    """世界分组：四个大区节点连成环，中心一个聚焦点。"""
     img = base()
     d = ImageDraw.Draw(img, "RGBA")
     c = (256, 256)
-    R = 180
+    R = 208
+    nr = 34
 
-    # 四根辐条（细，暗青）
-    spokes = (86, 176, 198, 255)
-    for a in (0, 90, 180, 270):
-        d.line([P(*c), P(*pt(c, R, a))], fill=spokes, width=L(12))
-
-    # 外环
     d.ellipse(box(c, R), outline=CY, width=L(LW))
 
-    # 四个节点
     for a in (0, 90, 180, 270):
         p = pt(c, R, a)
-        d.ellipse(box(p, 38), fill=DARK)
-        d.ellipse(box(p, 38), outline=CY, width=L(LW))
+        d.ellipse(box(p, nr), fill=WHITE)
 
-    # 中心
-    d.ellipse(box(c, 24), fill=AM)
+    d.ellipse(box(c, 26), fill=AM)
     return img
 
 
@@ -156,12 +142,13 @@ def main():
         dst = os.path.join(assets, name, "icon.png")
         os.makedirs(os.path.dirname(dst), exist_ok=True)
         out.save(dst, "PNG", optimize=True)
-        smalls.append(out.resize((64, 64), Image.LANCZOS))
+        smalls.append(out.resize((48, 48), Image.LANCZOS))
         print(f"{dst}  {os.path.getsize(dst)} bytes")
 
-    strip = Image.new("RGB", (64 * 3 + 40, 104), (10, 16, 24))
+    # 模拟插件列表：深灰背景上的 48px
+    strip = Image.new("RGB", (48 * 3 + 60, 96), (43, 43, 43))
     for i, s in enumerate(smalls):
-        strip.paste(s, (10 + i * 68, 20))
+        strip.paste(s, (15 + i * 63, 24))
     prev = os.path.join(os.environ.get("TEMP", "."), "muai-icon-preview.png")
     strip.save(prev)
     print("preview:", prev)
