@@ -19,9 +19,9 @@
       "utility"
     ],
     "RepoUrl": "https://github.com/SuzukazeYuYa/DataAysnc",
-    "IconUrl": "https://raw.githubusercontent.com/SuzukazeYuYa/MuAi/eef8a9cbbc9acf3e6387cf2aebff79dccfada5f8/assets/DataAysnc/icon.png",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/SuzukazeYuYa/MuAi/eef8a9cbbc9acf3e6387cf2aebff79dccfada5f8/dist/DataAysnc/1.9.0.1/DataAysnc.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/SuzukazeYuYa/MuAi/eef8a9cbbc9acf3e6387cf2aebff79dccfada5f8/dist/DataAysnc/1.9.0.1/DataAysnc.zip",
+    "IconUrl": "https://raw.githubusercontent.com/SuzukazeYuYa/MuAi/d833617d4e49347ab537fe333ed83364508d9157/assets/DataAysnc/icon.png",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/SuzukazeYuYa/MuAi/d833617d4e49347ab537fe333ed83364508d9157/dist/DataAysnc/1.9.0.1/DataAysnc.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/SuzukazeYuYa/MuAi/d833617d4e49347ab537fe333ed83364508d9157/dist/DataAysnc/1.9.0.1/DataAysnc.zip",
     "LastUpdate": 1798098101,
     "IsHide": false,
     "IsTestingExclusive": false,
@@ -36,7 +36,7 @@
     "Punchline": "对目标玩家自动交付指定物品与金币，并自动接受收到的交易。",
     "Description": "按背包物品与金币清单，分轮向目标玩家发起交易、放入物品与金币、锁定并确认；支持自动接受他人发起的交易（自动点「提出条件」与「是」）。",
     "InternalName": "AutoTrade",
-    "AssemblyVersion": "1.0.0.0",
+    "AssemblyVersion": "1.0.0.1",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
     "Tags": [
@@ -45,17 +45,17 @@
       "trade"
     ],
     "RepoUrl": "https://github.com/SuzukazeYuYa/AutoTrade",
-    "IconUrl": "https://raw.githubusercontent.com/SuzukazeYuYa/MuAi/eef8a9cbbc9acf3e6387cf2aebff79dccfada5f8/assets/AutoTrade/icon.png",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/SuzukazeYuYa/MuAi/eef8a9cbbc9acf3e6387cf2aebff79dccfada5f8/dist/AutoTrade/1.0.0.0/AutoTrade.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/SuzukazeYuYa/MuAi/eef8a9cbbc9acf3e6387cf2aebff79dccfada5f8/dist/AutoTrade/1.0.0.0/AutoTrade.zip",
-    "LastUpdate": 1798096846,
+    "IconUrl": "https://raw.githubusercontent.com/SuzukazeYuYa/MuAi/d833617d4e49347ab537fe333ed83364508d9157/assets/AutoTrade/icon.png",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/SuzukazeYuYa/MuAi/d833617d4e49347ab537fe333ed83364508d9157/dist/AutoTrade/1.0.0.1/AutoTrade.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/SuzukazeYuYa/MuAi/d833617d4e49347ab537fe333ed83364508d9157/dist/AutoTrade/1.0.0.1/AutoTrade.zip",
+    "LastUpdate": 1798188332,
     "IsHide": false,
     "IsTestingExclusive": false,
     "LoadRequiredState": 0,
     "LoadSync": false,
     "CanUnloadAsync": false,
     "AcceptsFeedback": false,
-    "Changelog": "1.0.0.0：首次发布。按背包物品与金币清单分轮向目标玩家发起交易、放入物品与金币、锁定并确认，并自动接受他人发起的交易。"
+    "Changelog": "1.0.0.1：插件图标换成 MuAi 统一风格（金币 + 对流箭头），图标随程序集一起更新，功能逻辑未改动。"
   },
   {
     "Author": "MuAi",
@@ -71,9 +71,9 @@
       "ui"
     ],
     "RepoUrl": "https://github.com/SuzukazeYuYa/WorldGrouping",
-    "IconUrl": "https://raw.githubusercontent.com/SuzukazeYuYa/MuAi/eef8a9cbbc9acf3e6387cf2aebff79dccfada5f8/assets/WorldGrouping/icon.png",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/SuzukazeYuYa/MuAi/eef8a9cbbc9acf3e6387cf2aebff79dccfada5f8/dist/WorldGrouping/1.0.0.0/WorldGrouping.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/SuzukazeYuYa/MuAi/eef8a9cbbc9acf3e6387cf2aebff79dccfada5f8/dist/WorldGrouping/1.0.0.0/WorldGrouping.zip",
+    "IconUrl": "https://raw.githubusercontent.com/SuzukazeYuYa/MuAi/d833617d4e49347ab537fe333ed83364508d9157/assets/WorldGrouping/icon.png",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/SuzukazeYuYa/MuAi/d833617d4e49347ab537fe333ed83364508d9157/dist/WorldGrouping/1.0.0.0/WorldGrouping.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/SuzukazeYuYa/MuAi/d833617d4e49347ab537fe333ed83364508d9157/dist/WorldGrouping/1.0.0.0/WorldGrouping.zip",
     "LastUpdate": 1798096846,
     "IsHide": false,
     "IsTestingExclusive": false,
