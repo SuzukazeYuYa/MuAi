@@ -18,10 +18,10 @@ S = 512           # 输出尺寸
 K = 4             # 超采样倍率
 W = S * K
 
-CY = (87, 215, 232, 255)      # 主青
-DARK = (33, 76, 94, 255)      # 深青面块
-AM = (240, 196, 90, 255)      # 琥珀
-LW = 15                       # 统一线宽（512 坐标）
+CY = (110, 230, 245, 255)     # 主青
+DARK = (46, 104, 126, 255)    # 深青面块
+AM = (255, 200, 72, 255)      # 琥珀
+LW = 20                       # 统一线宽（512 坐标）
 
 
 def P(x, y):
@@ -65,13 +65,14 @@ def arc_arrow(d, c, r, start, end, color=CY, lw=LW, size=30, round_start=True):
 
 
 def base():
+    # 底色整体上提一档，避免小尺寸下糊成一块黑
     grad = Image.radial_gradient("L").resize((W, W), Image.BICUBIC)
-    grad = grad.point(lambda v: min(255, int(255 * (v / 255) ** 0.42)))
-    img = ImageOps.colorize(grad, black=(20, 34, 47), white=(4, 7, 11)).convert("RGBA")
+    grad = grad.point(lambda v: min(255, int(255 * (v / 255) ** 0.55)))
+    img = ImageOps.colorize(grad, black=(36, 74, 96), white=(12, 26, 38)).convert("RGBA")
 
     glow = Image.radial_gradient("L").resize((W, W), Image.BICUBIC)
-    glow = glow.point(lambda v: max(0, int(44 * (1 - min(1.0, v / 170.0)) ** 2)))
-    tint = Image.new("RGBA", (W, W), (87, 215, 232, 255))
+    glow = glow.point(lambda v: max(0, int(52 * (1 - min(1.0, v / 150.0)) ** 2)))
+    tint = Image.new("RGBA", (W, W), (110, 230, 245, 255))
     tint.putalpha(glow)
     return Image.alpha_composite(img, tint)
 
@@ -90,10 +91,10 @@ def icon_sync():
     img = base()
     d = ImageDraw.Draw(img, "RGBA")
 
-    person(d, 302, 198, 30, 300, (52, 116, 138, 255))   # 后
-    person(d, 200, 228, 34, 340, CY)                      # 前
+    person(d, 300, 196, 34, 306, (66, 140, 165, 255))   # 后
+    person(d, 200, 228, 38, 352, CY)                      # 前
 
-    arc_arrow(d, (256, 248), 178, 312, 298, size=30)
+    arc_arrow(d, (256, 248), 202, 312, 298, size=34)
     return img
 
 
@@ -103,12 +104,12 @@ def icon_trade():
     d = ImageDraw.Draw(img, "RGBA")
     c = (256, 248)
 
-    d.ellipse(box(c, 88), fill=AM)
-    d.ellipse(box(c, 64), outline=(120, 82, 18, 255), width=L(8))
+    d.ellipse(box(c, 100), fill=AM)
+    d.ellipse(box(c, 74), outline=(26, 62, 80, 255), width=L(9))
 
-    r = 158
-    arc_arrow(d, c, r, 200, 340, size=30)
-    arc_arrow(d, c, r, 20, 160, size=30)
+    r = 182
+    arc_arrow(d, c, r, 200, 340, size=34)
+    arc_arrow(d, c, r, 20, 160, size=34)
     return img
 
 
@@ -117,12 +118,12 @@ def icon_group():
     img = base()
     d = ImageDraw.Draw(img, "RGBA")
     c = (256, 256)
-    R = 162
+    R = 180
 
     # 四根辐条（细，暗青）
-    spokes = (58, 132, 152, 255)
+    spokes = (86, 176, 198, 255)
     for a in (0, 90, 180, 270):
-        d.line([P(*c), P(*pt(c, R, a))], fill=spokes, width=L(10))
+        d.line([P(*c), P(*pt(c, R, a))], fill=spokes, width=L(12))
 
     # 外环
     d.ellipse(box(c, R), outline=CY, width=L(LW))
@@ -130,11 +131,11 @@ def icon_group():
     # 四个节点
     for a in (0, 90, 180, 270):
         p = pt(c, R, a)
-        d.ellipse(box(p, 36), fill=DARK)
-        d.ellipse(box(p, 36), outline=CY, width=L(LW))
+        d.ellipse(box(p, 38), fill=DARK)
+        d.ellipse(box(p, 38), outline=CY, width=L(LW))
 
     # 中心
-    d.ellipse(box(c, 20), fill=AM)
+    d.ellipse(box(c, 24), fill=AM)
     return img
 
 
