@@ -1,0 +1,19 @@
+{
+  "plugin": "WorldGrouping",
+  "version": "1.1.1.0",
+  "builtAt": "2026-12-27T17:18:24+08:00",
+  "sourceCommit": "fec52c6",
+  "dependencies": [
+    "AddonToolkit.dll",
+    "FFXIVClientStructs.Expansion.dll",
+    "GuerrillaNtp.dll",
+    "Jeffijoe.MessageFormat.dll",
+    "Markdig.dll",
+    "Microsoft.Extensions.DependencyInjection.dll",
+    "OmenTools.dll",
+    "TinyPinyin.dll"
+  ],
+  "package": "WorldGrouping.zip",
+  "packageSha256": "d2f2ee1f38af69afaa5831f07feb92fd7b99a05176e4954aefb78356008da470",
+  "dllSha256": "ab7d03d331ccdcb4b5c0b29d3fb89d734401d287b697b4ba8209212ef40582bd"
+}
