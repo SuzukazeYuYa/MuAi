@@ -1,0 +1,9 @@
+﻿{
+    "plugin":  "PluginManager",
+    "version":  "1.0.0.1",
+    "builtAt":  "2026-12-30T07:31:27+08:00",
+    "sourceCommit":  "24a2e8f",
+    "package":  "PluginManager.zip",
+    "packageSha256":  "2b54cf800e6c89375e3b71c81251ec4b960e6ad65fdf8084118ba696280d4d4b",
+    "dllSha256":  "b522b0374f128d549dda876d6b466ee8a1e4d861ed54cf0a2c927171733ec505"
+}
