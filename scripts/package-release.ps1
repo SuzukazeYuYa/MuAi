@@ -1,4 +1,4 @@
-# 把三个插件工程 Release 产物打包进统一发布仓库的 dist 目录
+# 把各插件工程 Release 产物打包进统一发布仓库的 dist 目录
 # 用法：pwsh -File scripts\package-release.ps1            （用现有 Release 产物打包）
 #       pwsh -File scripts\package-release.ps1 -Build     （先各跑一次 dotnet build -c Release）
 [CmdletBinding()]
@@ -10,7 +10,7 @@ param(
 
 $ErrorActionPreference = 'Stop'
 
-$plugins = @('DataAysnc', 'AutoTrade', 'WorldGrouping')
+$plugins = @('DataAysnc', 'AutoTrade', 'WorldGrouping', 'PluginManager')
 $summary = @()
 
 foreach ($name in $plugins) {
