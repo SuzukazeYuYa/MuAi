@@ -86,7 +86,7 @@
     "Punchline": "用常驻集合与情景模式统一管理插件的开启与关闭。",
     "Description": "扫描全部已安装插件并单独开关；支持把插件编入常驻集合（开启期间成员一直保持开启，多个集合同持有时需全部关闭才会关闭插件）和情景模式（同一时间只激活一个，切换时关闭其他情景独有的插件，交集插件不动，常驻集合中的插件不会被关闭）；支持从卫月原生合集导入。",
     "InternalName": "PluginManager",
-    "AssemblyVersion": "1.0.0.7",
+    "AssemblyVersion": "1.0.0.8",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
     "Tags": [
@@ -100,15 +100,15 @@
       "utility"
     ],
     "RepoUrl": "https://github.com/SuzukazeYuYa/PluginManager",
-    "IconUrl": "https://raw.githubusercontent.com/SuzukazeYuYa/MuAi/3ec92f364de825aa67346ee37418d8553ac7141d/assets/PluginManager/icon.png",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/SuzukazeYuYa/MuAi/3ec92f364de825aa67346ee37418d8553ac7141d/dist/PluginManager/1.0.0.7/PluginManager.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/SuzukazeYuYa/MuAi/3ec92f364de825aa67346ee37418d8553ac7141d/dist/PluginManager/1.0.0.7/PluginManager.zip",
-    "LastUpdate": 1798588198,
+    "IconUrl": "https://raw.githubusercontent.com/SuzukazeYuYa/MuAi/201018050ffa8944625c5e64f1a564c0537408a1/assets/PluginManager/icon.png",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/SuzukazeYuYa/MuAi/201018050ffa8944625c5e64f1a564c0537408a1/dist/PluginManager/1.0.0.8/PluginManager.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/SuzukazeYuYa/MuAi/201018050ffa8944625c5e64f1a564c0537408a1/dist/PluginManager/1.0.0.8/PluginManager.zip",
+    "LastUpdate": 1798588297,
     "IsHide": false,
     "IsTestingExclusive": false,
     "LoadRequiredState": 0,
     "LoadSync": false,
     "CanUnloadAsync": true,
-    "Changelog": "1.0.0.7：收藏夹支持拖动排序。标题行右侧新增「管理」按钮，点击进入拖动模式（按钮变「取消」并显示提示）；按住条目拖到另一条目上即可调整顺序（向后拖落在目标之后、向前拖落在目标之前），松手即保存；管理模式下开关仅作状态图形展示，点「取消」退出并恢复开关点击。"
+    "Changelog": "1.0.0.8：收藏夹条目固定宽度（名称栏 8 个汉字宽，随字体缩放）；名称放不下时英文名改用首字母缩写（AutoRetainer→AR、SomethingLongName→SLN、auto_retainer_plus→ARP），中文等非英文名省略号截断；悬停条目可看完整名称。"
   }
 ]
