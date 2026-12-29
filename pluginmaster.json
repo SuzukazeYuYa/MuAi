@@ -79,5 +79,36 @@
     "IsTestingExclusive": false,
     "LoadPriority": 0,
     "Changelog": "1.1.1.0：跨界传送窗口打开时自动定位到当前世界所属大区；新增「返回原始服务器」按钮，不在原始服务器时可一键传回。修复设置窗两个同名开关共用 ID 导致点击错乱的问题，调整开关切换与重启提示。"
+  },
+  {
+    "Author": "MuAi",
+    "Name": "卫月插件管理器",
+    "Punchline": "用常驻集合与情景模式统一管理插件的开启与关闭。",
+    "Description": "扫描全部已安装插件并单独开关；支持把插件编入常驻集合（开启期间成员一直保持开启，多个集合同持有时需全部关闭才会关闭插件）和情景模式（同一时间只激活一个，切换时关闭其他情景独有的插件，交集插件不动，常驻集合中的插件不会被关闭）；支持从卫月原生合集导入。",
+    "InternalName": "PluginManager",
+    "AssemblyVersion": "1.0.0.0",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 15,
+    "Tags": [
+      "plugin",
+      "manager",
+      "preset",
+      "collection",
+      "utility"
+    ],
+    "CategoryTags": [
+      "utility"
+    ],
+    "RepoUrl": "https://github.com/SuzukazeYuYa/PluginManager",
+    "IconUrl": "https://raw.githubusercontent.com/SuzukazeYuYa/MuAi/f38ae42bd482b6abe839ec7105941ab90482ebd3/assets/PluginManager/icon.png",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/SuzukazeYuYa/MuAi/f38ae42bd482b6abe839ec7105941ab90482ebd3/dist/PluginManager/1.0.0.0/PluginManager.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/SuzukazeYuYa/MuAi/f38ae42bd482b6abe839ec7105941ab90482ebd3/dist/PluginManager/1.0.0.0/PluginManager.zip",
+    "LastUpdate": 1798586945,
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": true,
+    "Changelog": "1.0.0.0：首个版本。快捷操作一键切换常驻集合与情景模式；插件列表显示图标、简介、来源，胶囊滑块开关与合集管理；常驻集合共享保护；情景模式互斥切换且常驻内容不被关闭；支持从卫月原生合集导入。"
   }
 ]
