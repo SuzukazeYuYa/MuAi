@@ -84,9 +84,9 @@
     "Author": "MuAi",
     "Name": "卫月插件管理器",
     "Punchline": "用全局常驻列表与情景模式（互斥集合）统一管理插件的开启与关闭。",
-    "Description": "扫描全部已安装插件并单独开关；支持把插件设为常驻（全局唯一、始终开启、优先级最高，只有移除常驻才会解除）和互斥集合/情景模式（同一时间只激活一个，切换时关闭其他情景独有的插件，交集插件不动，常驻插件不会被关闭）；支持从卫月原生合集导入为情景模式。",
+    "Description": "扫描全部已安装插件并单独开关；支持把插件设为常驻（全局唯一、始终开启、优先级最高，只有移除常驻才会解除，与收藏夹互斥）和互斥集合/情景模式（同一时间只激活一个，切换时关闭其他情景独有的插件，交集插件不动，常驻插件不会被关闭）；支持从卫月原生合集导入为情景模式。",
     "InternalName": "PluginManager",
-    "AssemblyVersion": "1.0.0.14",
+    "AssemblyVersion": "1.0.0.15",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
     "Tags": [
@@ -100,15 +100,15 @@
       "utility"
     ],
     "RepoUrl": "https://github.com/SuzukazeYuYa/PluginManager",
-    "IconUrl": "https://raw.githubusercontent.com/SuzukazeYuYa/MuAi/dfcc5dc2299431a4ec5d33fcbe8fa0915d688169/assets/PluginManager/icon.png",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/SuzukazeYuYa/MuAi/dfcc5dc2299431a4ec5d33fcbe8fa0915d688169/dist/PluginManager/1.0.0.14/PluginManager.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/SuzukazeYuYa/MuAi/dfcc5dc2299431a4ec5d33fcbe8fa0915d688169/dist/PluginManager/1.0.0.14/PluginManager.zip",
-    "LastUpdate": 1798590282,
+    "IconUrl": "https://raw.githubusercontent.com/SuzukazeYuYa/MuAi/9c26f113ee1daf2ad7c72d5e8acc7fba0e137f20/assets/PluginManager/icon.png",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/SuzukazeYuYa/MuAi/9c26f113ee1daf2ad7c72d5e8acc7fba0e137f20/dist/PluginManager/1.0.0.15/PluginManager.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/SuzukazeYuYa/MuAi/9c26f113ee1daf2ad7c72d5e8acc7fba0e137f20/dist/PluginManager/1.0.0.15/PluginManager.zip",
+    "LastUpdate": 1798590564,
     "IsHide": false,
     "IsTestingExclusive": false,
     "LoadRequiredState": 0,
     "LoadSync": false,
     "CanUnloadAsync": true,
-    "Changelog": "1.0.0.14：常驻重做——删除常驻集合设定与「常驻集合」页签，改为全局唯一的常驻插件列表；首页常驻条目为收藏夹同款卡片（圆角底板+图标+名称，无开关、不写已开启、不显示数量）；常驻优先级最高、始终开启，除非移除常驻否则不会被关闭；标题旁自绘垃圾桶图标进入管理模式后条目右侧出现红色叉号可移除常驻；旧版已开启常驻集合自动迁移并入常驻列表。"
+    "Changelog": "1.0.0.15：合集管理弹窗顺序改为 常驻→收藏夹→情景模式（收藏夹移到情景模式上方）；常驻与收藏夹互斥——加入收藏夹自动移出常驻（未被当前情景持有时关闭），设为常驻自动移出收藏夹并立即开启；首页条目英文首字母缩写改用点分隔（如 RotationSolverReborn→R.S.R）；窗口最小宽度按实际布局校正为 3 个收藏夹条目再多一点。"
   }
 ]
