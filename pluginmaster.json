@@ -86,7 +86,7 @@
     "Punchline": "用全局常驻列表与情景模式（互斥集合）统一管理插件的开启与关闭。",
     "Description": "扫描全部已安装插件并单独开关；支持把插件设为常驻（全局唯一、始终开启、优先级最高，只有移除常驻才会解除，与收藏夹互斥）和互斥集合/情景模式（同一时间只激活一个，切换时关闭其他情景独有的插件，交集插件不动，常驻插件不会被关闭）；支持从卫月原生合集导入为情景模式。",
     "InternalName": "PluginManager",
-    "AssemblyVersion": "1.0.0.15",
+    "AssemblyVersion": "1.0.0.16",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
     "Tags": [
@@ -100,15 +100,15 @@
       "utility"
     ],
     "RepoUrl": "https://github.com/SuzukazeYuYa/PluginManager",
-    "IconUrl": "https://raw.githubusercontent.com/SuzukazeYuYa/MuAi/9c26f113ee1daf2ad7c72d5e8acc7fba0e137f20/assets/PluginManager/icon.png",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/SuzukazeYuYa/MuAi/9c26f113ee1daf2ad7c72d5e8acc7fba0e137f20/dist/PluginManager/1.0.0.15/PluginManager.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/SuzukazeYuYa/MuAi/9c26f113ee1daf2ad7c72d5e8acc7fba0e137f20/dist/PluginManager/1.0.0.15/PluginManager.zip",
-    "LastUpdate": 1798590564,
+    "IconUrl": "https://raw.githubusercontent.com/SuzukazeYuYa/MuAi/7b18e94ddd6569c7da70ba97dc4c5be3a3408a3a/assets/PluginManager/icon.png",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/SuzukazeYuYa/MuAi/7b18e94ddd6569c7da70ba97dc4c5be3a3408a3a/dist/PluginManager/1.0.0.16/PluginManager.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/SuzukazeYuYa/MuAi/7b18e94ddd6569c7da70ba97dc4c5be3a3408a3a/dist/PluginManager/1.0.0.16/PluginManager.zip",
+    "LastUpdate": 1798590949,
     "IsHide": false,
     "IsTestingExclusive": false,
     "LoadRequiredState": 0,
     "LoadSync": false,
     "CanUnloadAsync": true,
-    "Changelog": "1.0.0.15：合集管理弹窗顺序改为 常驻→收藏夹→情景模式（收藏夹移到情景模式上方）；常驻与收藏夹互斥——加入收藏夹自动移出常驻（未被当前情景持有时关闭），设为常驻自动移出收藏夹并立即开启；首页条目英文首字母缩写改用点分隔（如 RotationSolverReborn→R.S.R）；窗口最小宽度按实际布局校正为 3 个收藏夹条目再多一点。"
+    "Changelog": "1.0.0.16：快捷操作页最小宽度改为按 4 个收藏夹条目并排再多一点（与截图一致）；最小高度按快捷操作全部内容动态计算，内容变多/换行时自动撑高，保证所有元素完整显示；统一情景模式、常驻、收藏夹的分区页签标题风格（圆角底板+描边+强调线+居中标题）；情景模式按钮排、关闭当前情景按钮与常驻条目居中显示（逐行居中），收藏夹左对齐成列。"
   }
 ]
