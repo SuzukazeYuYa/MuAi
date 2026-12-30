@@ -1,9 +1,9 @@
-﻿{
-    "plugin":  "PluginManager",
-    "version":  "1.0.0.62",
-    "builtAt":  "2026-12-30T16:11:02+08:00",
-    "sourceCommit":  "e66e29c",
-    "package":  "PluginManager.zip",
-    "packageSha256":  "6571d98eb649a5f25076a8c3a747988d4e4b24761e26d15cd0b8914f82be9178",
-    "dllSha256":  "be3d827324fe939444ce416d0277bcb9bc1fe46d945405241604c46652d26e1f"
+{
+  "plugin": "PluginManager",
+  "version": "1.0.0.62",
+  "builtAt": "2026-12-30T16:12:14+08:00",
+  "sourceCommit": "e66e29c",
+  "package": "PluginManager.zip",
+  "packageSha256": "df5dfc8b35c3a54ce35eec58f95630e0d46e5d4f0f09cfffeeafc1b875b5c08f",
+  "dllSha256": "8531cafde7b1f29a3d62a34cef520f2433b2cba88e432a956845bde67616ad07"
 }

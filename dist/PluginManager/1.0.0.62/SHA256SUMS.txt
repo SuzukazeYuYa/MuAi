@@ -1,1 +1,1 @@
-﻿6571d98eb649a5f25076a8c3a747988d4e4b24761e26d15cd0b8914f82be9178  PluginManager.zip
+df5dfc8b35c3a54ce35eec58f95630e0d46e5d4f0f09cfffeeafc1b875b5c08f  PluginManager.zip
