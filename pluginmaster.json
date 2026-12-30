@@ -83,10 +83,10 @@
   {
     "Author": "MuAi",
     "Name": "卫月插件管理器",
-    "Punchline": "用常驻集合与情景模式统一管理插件的开启与关闭。",
-    "Description": "扫描全部已安装插件并单独开关；支持把插件编入常驻集合（开启期间成员一直保持开启，多个集合同持有时需全部关闭才会关闭插件）和情景模式（同一时间只激活一个，切换时关闭其他情景独有的插件，交集插件不动，常驻集合中的插件不会被关闭）；支持从卫月原生合集导入。",
+    "Punchline": "用全局常驻列表与情景模式（互斥集合）统一管理插件的开启与关闭。",
+    "Description": "扫描全部已安装插件并单独开关；支持把插件设为常驻（全局唯一、始终开启、优先级最高，只有移除常驻才会解除）和互斥集合/情景模式（同一时间只激活一个，切换时关闭其他情景独有的插件，交集插件不动，常驻插件不会被关闭）；支持从卫月原生合集导入为情景模式。",
     "InternalName": "PluginManager",
-    "AssemblyVersion": "1.0.0.13",
+    "AssemblyVersion": "1.0.0.14",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
     "Tags": [
@@ -100,15 +100,15 @@
       "utility"
     ],
     "RepoUrl": "https://github.com/SuzukazeYuYa/PluginManager",
-    "IconUrl": "https://raw.githubusercontent.com/SuzukazeYuYa/MuAi/30a5c814cfc6ed7c9eeca155ce023506697843e7/assets/PluginManager/icon.png",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/SuzukazeYuYa/MuAi/30a5c814cfc6ed7c9eeca155ce023506697843e7/dist/PluginManager/1.0.0.13/PluginManager.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/SuzukazeYuYa/MuAi/30a5c814cfc6ed7c9eeca155ce023506697843e7/dist/PluginManager/1.0.0.13/PluginManager.zip",
-    "LastUpdate": 1798589666,
+    "IconUrl": "https://raw.githubusercontent.com/SuzukazeYuYa/MuAi/dfcc5dc2299431a4ec5d33fcbe8fa0915d688169/assets/PluginManager/icon.png",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/SuzukazeYuYa/MuAi/dfcc5dc2299431a4ec5d33fcbe8fa0915d688169/dist/PluginManager/1.0.0.14/PluginManager.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/SuzukazeYuYa/MuAi/dfcc5dc2299431a4ec5d33fcbe8fa0915d688169/dist/PluginManager/1.0.0.14/PluginManager.zip",
+    "LastUpdate": 1798590282,
     "IsHide": false,
     "IsTestingExclusive": false,
     "LoadRequiredState": 0,
     "LoadSync": false,
     "CanUnloadAsync": true,
-    "Changelog": "1.0.0.13：收藏夹标题不再显示数量，只保留「收藏夹」三个字；管理按钮紧跟标题之后，改为自绘上下双箭头排序图标（不写「管理/取消」文字，激活时粉色高亮，悬停有提示），拖动排序操作方式不变。"
+    "Changelog": "1.0.0.14：常驻重做——删除常驻集合设定与「常驻集合」页签，改为全局唯一的常驻插件列表；首页常驻条目为收藏夹同款卡片（圆角底板+图标+名称，无开关、不写已开启、不显示数量）；常驻优先级最高、始终开启，除非移除常驻否则不会被关闭；标题旁自绘垃圾桶图标进入管理模式后条目右侧出现红色叉号可移除常驻；旧版已开启常驻集合自动迁移并入常驻列表。"
   }
 ]
