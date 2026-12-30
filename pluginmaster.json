@@ -100,9 +100,9 @@
       "utility"
     ],
     "RepoUrl": "https://github.com/SuzukazeYuYa/PluginManager",
-    "IconUrl": "https://raw.githubusercontent.com/SuzukazeYuYa/MuAi/539fbf4bfc01412bc2e19f3d02cb052b777d7685/assets/PluginManager/icon.png",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/SuzukazeYuYa/MuAi/539fbf4bfc01412bc2e19f3d02cb052b777d7685/dist/PluginManager/1.0.0.34/PluginManager.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/SuzukazeYuYa/MuAi/539fbf4bfc01412bc2e19f3d02cb052b777d7685/dist/PluginManager/1.0.0.34/PluginManager.zip",
+    "IconUrl": "https://raw.githubusercontent.com/SuzukazeYuYa/MuAi/eded9cd4e5a27c81441dc1e06aa38c06b980e7d2/assets/PluginManager/icon.png",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/SuzukazeYuYa/MuAi/eded9cd4e5a27c81441dc1e06aa38c06b980e7d2/dist/PluginManager/1.0.0.34/PluginManager.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/SuzukazeYuYa/MuAi/eded9cd4e5a27c81441dc1e06aa38c06b980e7d2/dist/PluginManager/1.0.0.34/PluginManager.zip",
     "LastUpdate": 1798594482,
     "IsHide": false,
     "IsTestingExclusive": false,
