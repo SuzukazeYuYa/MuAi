@@ -86,7 +86,7 @@
     "Punchline": "用常驻集合与情景模式统一管理插件的开启与关闭。",
     "Description": "扫描全部已安装插件并单独开关；支持把插件编入常驻集合（开启期间成员一直保持开启，多个集合同持有时需全部关闭才会关闭插件）和情景模式（同一时间只激活一个，切换时关闭其他情景独有的插件，交集插件不动，常驻集合中的插件不会被关闭）；支持从卫月原生合集导入。",
     "InternalName": "PluginManager",
-    "AssemblyVersion": "1.0.0.9",
+    "AssemblyVersion": "1.0.0.11",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
     "Tags": [
@@ -100,15 +100,15 @@
       "utility"
     ],
     "RepoUrl": "https://github.com/SuzukazeYuYa/PluginManager",
-    "IconUrl": "https://raw.githubusercontent.com/SuzukazeYuYa/MuAi/f33c5d066fd38b275172712ad48d52346b9b91f5/assets/PluginManager/icon.png",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/SuzukazeYuYa/MuAi/f33c5d066fd38b275172712ad48d52346b9b91f5/dist/PluginManager/1.0.0.9/PluginManager.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/SuzukazeYuYa/MuAi/f33c5d066fd38b275172712ad48d52346b9b91f5/dist/PluginManager/1.0.0.9/PluginManager.zip",
-    "LastUpdate": 1798588504,
+    "IconUrl": "https://raw.githubusercontent.com/SuzukazeYuYa/MuAi/10562042d08d2a43dba6145d473f17110e6d1ad2/assets/PluginManager/icon.png",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/SuzukazeYuYa/MuAi/10562042d08d2a43dba6145d473f17110e6d1ad2/dist/PluginManager/1.0.0.11/PluginManager.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/SuzukazeYuYa/MuAi/10562042d08d2a43dba6145d473f17110e6d1ad2/dist/PluginManager/1.0.0.11/PluginManager.zip",
+    "LastUpdate": 1798589121,
     "IsHide": false,
     "IsTestingExclusive": false,
     "LoadRequiredState": 0,
     "LoadSync": false,
     "CanUnloadAsync": true,
-    "Changelog": "1.0.0.9：窗口收紧，默认打开尺寸与最小尺寸均为 690×456（可按需拉大）；最小尺寸下各页自适应，快捷操作内容超出时可竖向滚动。"
+    "Changelog": "1.0.0.11：快捷操作页顺序改为 情景模式→常驻集合→收藏夹（置底），「关闭当前情景」单独一行在情景模式按钮下方；情景按钮统一 6 个汉字宽，名称超 6 字显示前 4 字+...，当前项去文字改绿色高亮；顶部不再重复管理器名称并去掉当前情景；刷新按钮移入插件列表页签工具条；窗口默认/最小尺寸改为略大于 3 列收藏夹（约 712×456，随字体缩放）。"
   }
 ]
