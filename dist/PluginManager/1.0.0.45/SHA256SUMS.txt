@@ -1,0 +1,1 @@
+﻿dbafe8b6fb1ce1556b9373b57c6f3bdbfd9720d30f68966904f9f0663bbae565  PluginManager.zip
