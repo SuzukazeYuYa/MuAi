@@ -19,7 +19,7 @@ https://raw.githubusercontent.com/SuzukazeYuYa/MuAi/main/pluginmaster.json
 | 角色配置同步 `DataAysnc` | 让所有角色共用一套 HUD、键位和操作设置 | 1.9.0.2 | [功能与命令](https://github.com/SuzukazeYuYa/DataAysnc#readme) |
 | 自动交易 `AutoTrade` | 按清单把物品和金币交给指定玩家，并自动接受别人的交易 | 1.0.0.2 | [功能与命令](https://github.com/SuzukazeYuYa/AutoTrade#readme) |
 | 世界分组 `WorldGrouping` | 让「跨界传送」重新按四大区分组显示服务器 | 1.1.1.0 | [功能与命令](https://github.com/SuzukazeYuYa/WorldGrouping#readme) |
-| 插件管理器 `PluginManager` | 用全局常驻开启列表与情景模式统一管理插件开关 | 1.0.0.43 | [功能与说明](https://github.com/SuzukazeYuYa/PluginManager#readme) |
+| 插件管理器 `PluginManager` | 用全局常驻开启列表与情景模式统一管理插件开关 | 1.0.0.44 | [功能与说明](https://github.com/SuzukazeYuYa/PluginManager#readme) |
 
 每个插件的功能细节、命令与注意事项都在上表「说明」列对应的仓库里。
 
