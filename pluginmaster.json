@@ -86,7 +86,7 @@
     "Punchline": "用全局常驻列表与情景模式（互斥集合）统一管理插件的开启与关闭。",
     "Description": "扫描全部已安装插件并单独开关；支持把插件设为常驻（全局唯一、始终开启、优先级最高，只有移除常驻才会解除，与收藏夹互斥）和互斥集合/情景模式（同一时间只激活一个，切换时关闭其他情景独有的插件，交集插件不动，常驻插件不会被关闭）；支持从卫月原生合集导入为情景模式。",
     "InternalName": "PluginManager",
-    "AssemblyVersion": "1.0.0.19",
+    "AssemblyVersion": "1.0.0.20",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
     "Tags": [
@@ -100,15 +100,15 @@
       "utility"
     ],
     "RepoUrl": "https://github.com/SuzukazeYuYa/PluginManager",
-    "IconUrl": "https://raw.githubusercontent.com/SuzukazeYuYa/MuAi/59813a73b349c78fb8bd971b20d710eb3b60bbce/assets/PluginManager/icon.png",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/SuzukazeYuYa/MuAi/59813a73b349c78fb8bd971b20d710eb3b60bbce/dist/PluginManager/1.0.0.19/PluginManager.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/SuzukazeYuYa/MuAi/59813a73b349c78fb8bd971b20d710eb3b60bbce/dist/PluginManager/1.0.0.19/PluginManager.zip",
-    "LastUpdate": 1798591394,
+    "IconUrl": "https://raw.githubusercontent.com/SuzukazeYuYa/MuAi/108a82d9363eb30ebd2a96009b5926b29ade3f6f/assets/PluginManager/icon.png",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/SuzukazeYuYa/MuAi/108a82d9363eb30ebd2a96009b5926b29ade3f6f/dist/PluginManager/1.0.0.20/PluginManager.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/SuzukazeYuYa/MuAi/108a82d9363eb30ebd2a96009b5926b29ade3f6f/dist/PluginManager/1.0.0.20/PluginManager.zip",
+    "LastUpdate": 1798591744,
     "IsHide": false,
     "IsTestingExclusive": false,
     "LoadRequiredState": 0,
     "LoadSync": false,
     "CanUnloadAsync": true,
-    "Changelog": "1.0.0.19：快捷操作页全部子项统一为收藏夹同款带边框圆角长方形（6px 圆角+1px 浅色描边+32px 高）：情景模式按钮与关闭当前情景按钮改为自绘圆角描边按钮（文字居中、激活项绿色高亮），常驻与收藏夹条目保持同款圆角底板与描边。"
+    "Changelog": "1.0.0.20：修正窗口尺寸——最小宽度改为纯 X 轴公式（4 个收藏夹条目+3 个间距+左右内边距+10px，默认字体 922px，不预留滚动条），最小高度独立按快捷操作内容计算；并按 Dalamud GlobalScale 换算窗口单位，修复界面缩放（如 125%/200%）下宽度和高度被二次放大（高度约 922px）的问题。"
   }
 ]
