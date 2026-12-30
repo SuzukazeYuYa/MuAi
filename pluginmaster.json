@@ -86,7 +86,7 @@
     "Punchline": "用全局常驻列表与情景模式（互斥集合）统一管理插件的开启与关闭。",
     "Description": "扫描全部已安装插件并单独开关；支持把插件设为常驻（全局唯一、始终开启、优先级最高，只有移除常驻才会解除，与快捷方式互斥）和互斥集合/情景模式（同一时间只激活一个，切换时关闭其他情景独有的插件，交集插件不动，常驻插件不会被关闭）；支持从卫月原生合集导入为情景模式。",
     "InternalName": "PluginManager",
-    "AssemblyVersion": "1.0.0.60",
+    "AssemblyVersion": "1.0.0.61",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
     "Tags": [
@@ -100,15 +100,15 @@
       "utility"
     ],
     "RepoUrl": "https://github.com/SuzukazeYuYa/PluginManager",
-    "IconUrl": "https://raw.githubusercontent.com/SuzukazeYuYa/MuAi/25c8527949eaa4a12d021382bb21d61848abf558/assets/PluginManager/icon.png",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/SuzukazeYuYa/MuAi/25c8527949eaa4a12d021382bb21d61848abf558/dist/PluginManager/1.0.0.60/PluginManager.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/SuzukazeYuYa/MuAi/25c8527949eaa4a12d021382bb21d61848abf558/dist/PluginManager/1.0.0.60/PluginManager.zip",
-    "LastUpdate": 1798598104,
+    "IconUrl": "https://raw.githubusercontent.com/SuzukazeYuYa/MuAi/2c03e91051d23e6bc396154199bc0875f99cc33d/assets/PluginManager/icon.png",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/SuzukazeYuYa/MuAi/2c03e91051d23e6bc396154199bc0875f99cc33d/dist/PluginManager/1.0.0.61/PluginManager.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/SuzukazeYuYa/MuAi/2c03e91051d23e6bc396154199bc0875f99cc33d/dist/PluginManager/1.0.0.61/PluginManager.zip",
+    "LastUpdate": 1798599069,
     "IsHide": false,
     "IsTestingExclusive": false,
     "LoadRequiredState": 0,
     "LoadSync": false,
     "CanUnloadAsync": true,
-    "Changelog": "1.0.0.60：图标升级为更丰富的 MuAi 统一风格（金色发光齿轮叠加胶囊开关、青色光环上四色光球）；README 重写为简短版本，结构与另外三个插件对齐。"
+    "Changelog": "1.0.0.61：插件列表状态列新增粉色「快捷方式」标签，位于金色「常驻开启」标签与情景标签之间并列显示；仅显示变化，规则不变。"
   }
 ]
