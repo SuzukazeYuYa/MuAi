@@ -86,7 +86,7 @@
     "Punchline": "用全局常驻列表与情景模式（互斥集合）统一管理插件的开启与关闭。",
     "Description": "扫描全部已安装插件并单独开关；支持把插件设为常驻（全局唯一、始终开启、优先级最高，只有移除常驻才会解除，与快捷方式互斥）和互斥集合/情景模式（同一时间只激活一个，切换时关闭其他情景独有的插件，交集插件不动，常驻插件不会被关闭）；支持从卫月原生合集导入为情景模式。",
     "InternalName": "PluginManager",
-    "AssemblyVersion": "1.1.0.1",
+    "AssemblyVersion": "1.1.0.2",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
     "Tags": [
@@ -100,15 +100,15 @@
       "utility"
     ],
     "RepoUrl": "https://github.com/SuzukazeYuYa/PluginManager",
-    "IconUrl": "https://raw.githubusercontent.com/SuzukazeYuYa/MuAi/433b89db8abfeab57bc623f834dbf6d9d0618f70/assets/PluginManager/icon.png",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/SuzukazeYuYa/MuAi/433b89db8abfeab57bc623f834dbf6d9d0618f70/dist/PluginManager/1.1.0.1/PluginManager.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/SuzukazeYuYa/MuAi/433b89db8abfeab57bc623f834dbf6d9d0618f70/dist/PluginManager/1.1.0.1/PluginManager.zip",
-    "LastUpdate": 1798620231,
+    "IconUrl": "https://raw.githubusercontent.com/SuzukazeYuYa/MuAi/880620cdd88762ac3bf6aabff2bef3d9afabc6f6/assets/PluginManager/icon.png",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/SuzukazeYuYa/MuAi/880620cdd88762ac3bf6aabff2bef3d9afabc6f6/dist/PluginManager/1.1.0.2/PluginManager.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/SuzukazeYuYa/MuAi/880620cdd88762ac3bf6aabff2bef3d9afabc6f6/dist/PluginManager/1.1.0.2/PluginManager.zip",
+    "LastUpdate": 1798653202,
     "IsHide": false,
     "IsTestingExclusive": false,
     "LoadRequiredState": 0,
     "LoadSync": false,
     "CanUnloadAsync": true,
-    "Changelog": "1.1.0.1：首页英文名称缩写优化——连续大写缩写整体保留（EdgeTTS.Dalamud → E.TTS.D），并忽略所有格 's（Rikuduo's Gadget → R.G）。"
+    "Changelog": "1.1.0.2：插件图标加载适配新版 PluginImageSource 重载并显式传入插件安装目录，已安装插件也能显示本地 images/icon.png；旧 TryGetIcon 重载保留兼容回退。"
   }
 ]
