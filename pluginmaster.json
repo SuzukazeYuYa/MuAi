@@ -86,7 +86,7 @@
     "Punchline": "用全局常驻列表与情景模式（互斥集合）统一管理插件的开启与关闭。",
     "Description": "扫描全部已安装插件并单独开关；支持把插件设为常驻（全局唯一、始终开启、优先级最高，只有移除常驻才会解除，与快捷方式互斥）和互斥集合/情景模式（同一时间只激活一个，切换时关闭其他情景独有的插件，交集插件不动，常驻插件不会被关闭）；支持从卫月原生合集导入为情景模式。",
     "InternalName": "PluginManager",
-    "AssemblyVersion": "1.0.0.31",
+    "AssemblyVersion": "1.0.0.32",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
     "Tags": [
@@ -100,15 +100,15 @@
       "utility"
     ],
     "RepoUrl": "https://github.com/SuzukazeYuYa/PluginManager",
-    "IconUrl": "https://raw.githubusercontent.com/SuzukazeYuYa/MuAi/28d423c2bf6c3eecf37b699fcb2dc044764f8de8/assets/PluginManager/icon.png",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/SuzukazeYuYa/MuAi/28d423c2bf6c3eecf37b699fcb2dc044764f8de8/dist/PluginManager/1.0.0.31/PluginManager.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/SuzukazeYuYa/MuAi/28d423c2bf6c3eecf37b699fcb2dc044764f8de8/dist/PluginManager/1.0.0.31/PluginManager.zip",
-    "LastUpdate": 1798593826,
+    "IconUrl": "https://raw.githubusercontent.com/SuzukazeYuYa/MuAi/c42c7dda4d00a0c99640588524b63647367b3f4a/assets/PluginManager/icon.png",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/SuzukazeYuYa/MuAi/c42c7dda4d00a0c99640588524b63647367b3f4a/dist/PluginManager/1.0.0.32/PluginManager.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/SuzukazeYuYa/MuAi/c42c7dda4d00a0c99640588524b63647367b3f4a/dist/PluginManager/1.0.0.32/PluginManager.zip",
+    "LastUpdate": 1798593962,
     "IsHide": false,
     "IsTestingExclusive": false,
     "LoadRequiredState": 0,
     "LoadSync": false,
     "CanUnloadAsync": true,
-    "Changelog": "1.0.0.31：首页三个分区（情景模式 / 常驻开启 / 快捷方式）之间的垂直间距加大到 16px，不再堆在一起；三个分区标题去掉圆角底板、描边与底部强调线外框，改为纯文字彩色标题（右侧状态文字与管理图标保持对齐）。"
+    "Changelog": "1.0.0.32：首页「常驻开启」子项名称由居中改为紧跟图标左对齐，配色风格（蓝色圆角底板、浅色描边、亮白名称文字、22px 图标）与快捷方式开启子项完全一致；条目宽度、每行 5 个与外链/删除按钮位置不变。"
   }
 ]
