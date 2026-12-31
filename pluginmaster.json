@@ -86,7 +86,7 @@
     "Punchline": "用全局常驻列表与情景模式（互斥集合）统一管理插件的开启与关闭。",
     "Description": "扫描全部已安装插件并单独开关；支持把插件设为常驻（全局唯一、始终开启、优先级最高，只有移除常驻才会解除，与快捷方式互斥）和互斥集合/情景模式（同一时间只激活一个，切换时关闭其他情景独有的插件，交集插件不动，常驻插件不会被关闭）；支持从卫月原生合集导入为情景模式。",
     "InternalName": "PluginManager",
-    "AssemblyVersion": "1.1.0.3",
+    "AssemblyVersion": "1.1.0.4",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
     "Tags": [
@@ -100,15 +100,15 @@
       "utility"
     ],
     "RepoUrl": "https://github.com/SuzukazeYuYa/PluginManager",
-    "IconUrl": "https://raw.githubusercontent.com/SuzukazeYuYa/MuAi/a6ee9b0b904be73fc93d939c80a6ca40dc0a0615/assets/PluginManager/icon.png",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/SuzukazeYuYa/MuAi/a6ee9b0b904be73fc93d939c80a6ca40dc0a0615/dist/PluginManager/1.1.0.3/PluginManager.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/SuzukazeYuYa/MuAi/a6ee9b0b904be73fc93d939c80a6ca40dc0a0615/dist/PluginManager/1.1.0.3/PluginManager.zip",
-    "LastUpdate": 1798675207,
+    "IconUrl": "https://raw.githubusercontent.com/SuzukazeYuYa/MuAi/a3a4215cd735f7943767e92045c1473f447e2892/assets/PluginManager/icon.png",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/SuzukazeYuYa/MuAi/a3a4215cd735f7943767e92045c1473f447e2892/dist/PluginManager/1.1.0.4/PluginManager.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/SuzukazeYuYa/MuAi/a3a4215cd735f7943767e92045c1473f447e2892/dist/PluginManager/1.1.0.4/PluginManager.zip",
+    "LastUpdate": 1798724093,
     "IsHide": false,
     "IsTestingExclusive": false,
     "LoadRequiredState": 0,
     "LoadSync": false,
     "CanUnloadAsync": true,
-    "Changelog": "1.1.0.3：图标按原生 TryGetIcon 原始流程优先获取，丢失时用本地 images/icon.png 独立缓存键兜底，都没有则统一显示问号占位。"
+    "Changelog": "1.1.0.4：情景模式支持调整顺序——首页标题旁新增排序图标进入拖动排序模式，情景模式页签的情景列表支持整行直接拖动排序，新增 GroupPlanner.MoveGroupTo 并保存顺序。"
   }
 ]
