@@ -53,7 +53,8 @@ foreach ($name in $plugins) {
     Copy-Item -LiteralPath $manifestPath -Destination $stage
     $icon = Join-Path $bin 'images\icon.png'
     if (-not (Test-Path -LiteralPath $icon)) { throw "$name 产物里没有 images\icon.png" }
-    Copy-Item -LiteralPath $icon -Destination (Join-Path $stage 'images\icon.png')
+    # images 目录下的全部图片随包分发（如 PluginManager 的 desktop-icon.png 桌面悬浮图标）
+    Get-ChildItem -LiteralPath (Join-Path $bin 'images') -File | Copy-Item -Destination (Join-Path $stage 'images')
 
     $zip = Join-Path $outDir "$name.zip"
     Compress-Archive -Path (Join-Path $stage '*') -DestinationPath $zip -CompressionLevel Optimal
