@@ -86,7 +86,7 @@
     "Punchline": "用全局常驻列表与情景模式（互斥集合）统一管理插件的开启与关闭。",
     "Description": "扫描全部已安装插件并单独开关；支持把插件设为常驻（全局唯一、始终开启、优先级最高，只有移除常驻才会解除，与快捷方式互斥）和互斥集合/情景模式（同一时间只激活一个，切换时关闭其他情景独有的插件，交集插件不动，常驻插件不会被关闭）；支持从卫月原生合集导入为情景模式。",
     "InternalName": "PluginManager",
-    "AssemblyVersion": "1.1.0.7",
+    "AssemblyVersion": "1.1.0.8",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
     "Tags": [
@@ -100,15 +100,15 @@
       "utility"
     ],
     "RepoUrl": "https://github.com/SuzukazeYuYa/PluginManager",
-    "IconUrl": "https://raw.githubusercontent.com/SuzukazeYuYa/MuAi/ccef88298e9c01fecd12978ad2707da17dda79de/assets/PluginManager/icon.png",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/SuzukazeYuYa/MuAi/ccef88298e9c01fecd12978ad2707da17dda79de/dist/PluginManager/1.1.0.7/PluginManager.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/SuzukazeYuYa/MuAi/ccef88298e9c01fecd12978ad2707da17dda79de/dist/PluginManager/1.1.0.7/PluginManager.zip",
-    "LastUpdate": 1798779373,
+    "IconUrl": "https://raw.githubusercontent.com/SuzukazeYuYa/MuAi/528e5fc6502c059223e3c5189ff121bdba41965c/assets/PluginManager/icon.png",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/SuzukazeYuYa/MuAi/528e5fc6502c059223e3c5189ff121bdba41965c/dist/PluginManager/1.1.0.8/PluginManager.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/SuzukazeYuYa/MuAi/528e5fc6502c059223e3c5189ff121bdba41965c/dist/PluginManager/1.1.0.8/PluginManager.zip",
+    "LastUpdate": 1798779956,
     "IsHide": false,
     "IsTestingExclusive": false,
     "LoadRequiredState": 0,
     "LoadSync": false,
     "CanUnloadAsync": true,
-    "Changelog": "1.1.0.7：桌面悬浮图标右键菜单新增「图标大小」滑块（28–112 px 实时调节、可重置默认 56 px）与「锁定位置」，修正默认落点右上角并自动迁移旧 0,0 配置；主页各分组标题下新增功能说明，情景模式排序按钮改为与标题同色。"
+    "Changelog": "1.1.0.8：主界面底部新增「快捷入口」复选框控制悬浮图标显隐，悬浮图标右键菜单新增浅红色「卫月插件安装器」；快捷方式支持管理模式红叉确认后移出，管理/排序/删除按钮补充悬停提示。"
   }
 ]
